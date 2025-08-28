@@ -1,0 +1,76 @@
+.rasmcha{
+    width: 280px;
+    height: 380px;
+    opacity: 1;
+    rotate: 360deg;
+    position: absolute;
+    bottom: 140px;
+    left: 150px;
+}
+.ra{ width: 280px;
+    height: 380px;
+    opacity: 1;
+    rotate: 360deg;
+    position: absolute;
+    bottom: 140px;
+    left: 1170px;
+}
+
+.ras{ width: 280px;
+    height: 380px;
+    opacity: 1;
+    rotate: 360deg;
+    position: absolute;
+    bottom: 140px;
+    left: 800px;
+}
+
+.rasm{ width: 280px;
+    height: 380px;
+    opacity: 1;
+    rotate: 360deg;
+    position: absolute;
+    bottom: 130px;
+    left: 480px;
+}
+
+
+h3{
+    padding-top: 30px;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 120%;
+    color: white;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.section-box{
+    padding-top: 50PX;
+    border: 2px solid black;
+    width: 325px;
+    height: 250px;
+    opacity: 1;
+    margin-top: 400px;
+    border-radius: 32px;
+    background-color: rgba(35, 32, 40, 1);
+
+}
+.text{
+    color: white;
+    text-align: center;
+
+}
+
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+main{
+    background-color: rgb(12, 11, 14);
+    padding-top: 50px;
+    padding-bottom: 90px;
+}
+    
